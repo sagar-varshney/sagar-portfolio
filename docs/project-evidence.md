@@ -13,6 +13,13 @@ The schema contains 12 tables, with admin/developer/member roles. The agent expo
 
 The repository contains no product screenshots or reusable demo login. Portfolio captures use its actual Next.js frontend, running against an isolated local fixture API with fictional sample data. This is visual evidence of the source interface, not a claim that the fixture API verifies production backend behavior. No production account or workspace data was created or used. The screenshot caption identifies a local sample workspace.
 
+## Meridian
+
+- A team project hosted on Render. Screenshots are from the project's saved captures of the actual overview, Data Studio, and business evidence views; the walkthrough does not expose account or customer details.
+- The built-in study processed 1,067,371 source rows from [UCI Online Retail II](https://doi.org/10.24432/C5CG6D). These are historical records from one UK retailer, not a live data feed. Purchase-line totals differ after cleaning.
+- In a separate [UCI Sales Transactions Weekly](https://doi.org/10.24432/C5XS4Q) backtest, the four-week average was chosen on W32–W43. On W44–W51 its WAPE was 27.00% versus 31.74% for a previous-week baseline over 6,488 product-weeks (14.9% lower). This is not evidence of live performance or profit gains.
+- Both source datasets are CC BY 4.0. Meridian transforms them into cleaned analytical views and aggregate benchmark results.
+
 ## BriefActions
 
 Sources: README; `docs/development.md`; `docs/performance.md`; `docs/release-check.md`; `server/index.mjs`; `flow_engine.py`; `CHANGELOG.md`.

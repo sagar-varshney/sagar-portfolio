@@ -48,3 +48,8 @@ dialog{width:calc(100% - 24px);max-height:94svh;border-radius:13px}.dialog-bar{p
 @media(max-width:760px){.walkthrough-image{height:220px}.walkthrough-description{margin-top:15px}}
 
 .walkthrough-heading{scroll-margin-top:90px}
+.meridian-graphic.product-capture{border-color:#68769980}
+.meridian-graphic .capture-bar,.meridian-graphic .capture-caption{background:#192136;color:#c3ccef}
+.meridian-graphic .capture-window img,.walkthrough[data-project=meridian] .walkthrough-image{object-fit:contain}
+.walkthrough[data-project=meridian] .walkthrough-step-button[aria-current=step]{border-color:#b2baff;background:#272e49}
+@media(max-width:760px){.walkthrough[data-project=meridian] .walkthrough-image{height:auto;aspect-ratio:16/9}}

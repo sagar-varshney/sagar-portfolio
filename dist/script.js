@@ -7,12 +7,23 @@ const projectContent = {
     <div class="project-walkthrough" data-walkthrough="taskboard"></div>
     <details class="case-engineering"><summary>How I built it <span aria-hidden="true">+</span></summary><div class="case-engineering-content">
     <h3>The problem</h3><p>Projects, sprints, tickets, discussions, and supporting files need shared context. Adding an assistant also creates a permission problem: its actions need the same account and role checks as ordinary application requests.</p>
-    <h3>The implementation</h3><p>I built a Next.js 15 / React 19 interface backed by Express and MySQL. It connects project and sprint management, role-aware tickets, attachment collaboration, and a LangGraph assistant using Gemini and Groq.</p>
+    <h3>The implementation</h3><p>I built TaskBoard during my technical internship at UZIO. Its Next.js 15 / React 19 interface and Express API connect project and sprint management, role-aware tickets, attachment collaboration, and a LangGraph assistant using Gemini and Groq.</p>
     <div class="dialog-stats"><div><b>40+</b><span>API operations</span></div><div><b>12</b><span>relational tables</span></div><div><b>9</b><span>AI tools</span></div></div>
     <h3>One decision that matters</h3><p>The assistant’s nine application tools call the authenticated API. That adds an API hop and keeps permission enforcement in the backend, where account state and roles are already checked.</p>
     <p class="case-code-link"><a href="https://github.com/sagar-varshney/TaskBoard-Project-Management/blob/main/src/services/agent.service.js" target="_blank" rel="noopener">See the API boundary in the source ↗<span class="sr-only"> (new tab)</span></a></p>
     <h3>What works today</h3><p>A deployed application with more than 40 API operations, a 12-table schema, eight SQL migrations, three user roles, and tool-based AI workflows. Cloudflare R2 supports attachment uploads, versions, metadata, comments, and saved analysis history.</p>
     <div class="tags"><span>Next.js 15</span><span>React 19</span><span>Express</span><span>MySQL</span><span>LangGraph</span><span>Cloudflare R2</span></div></div></details>`,
+  meridian: `
+    <p class="eyebrow muted">RETAIL ANALYTICS / TEAM PROJECT</p>
+    <h2 id="dialog-title"><img class="dialog-logo" src="assets/logos/meridian.svg" alt="" width="42" height="42">Meridian</h2>
+    <p class="dialog-intro">A retail intelligence platform I co-built to explore sales, segment customers, find frequently purchased product combinations, and evaluate weekly forecasts.</p>
+    <div class="project-links case-top-links"><a class="button light" href="https://meridian-retail-intelligence.onrender.com/" target="_blank" rel="noopener">Open Meridian ↗<span class="sr-only"> (new tab)</span></a><a class="text-link" href="https://doi.org/10.24432/C5CG6D" target="_blank" rel="noopener">View UCI dataset ↗<span class="sr-only"> (new tab)</span></a></div>
+    <div class="project-walkthrough" data-walkthrough="meridian"></div>
+    <details class="case-engineering"><summary>How we built it <span aria-hidden="true">+</span></summary><div class="case-engineering-content">
+    <h3>The implementation</h3><p>A Python pipeline cleans and aggregates 1,067,371 source rows from Online Retail II. A React and TypeScript dashboard presents sales, customer cohorts, basket analysis, and forecast results. An Express API and Supabase support authenticated workspaces and CSV imports.</p>
+    <h3>How we evaluated forecasts</h3><p>We selected the four-week moving average on earlier weeks of a separate UCI dataset, then compared it with a previous-week forecast on the same later product-weeks.</p>
+    <div class="case-benchmark"><span>RETROSPECTIVE WEEKLY SALES BENCHMARK</span><strong>14.9% lower forecast error</strong><p>Weighted absolute percentage error fell from 31.74% to 27.00% across 6,488 product-week predictions. This is a historical comparison, not evidence of revenue uplift or live performance.</p><a href="https://doi.org/10.24432/C5XS4Q" target="_blank" rel="noopener">View weekly sales dataset ↗<span class="sr-only"> (new tab)</span></a></div>
+    <div class="tags"><span>React</span><span>TypeScript</span><span>Python</span><span>Express</span><span>PostgreSQL</span><span>Supabase</span></div></div></details>`,
   flow: `
     <p class="eyebrow muted">MEETINGS TO ACTION / FULL-STACK + NLP</p>
     <h2 id="dialog-title"><img class="dialog-logo" src="assets/logos/briefactions.svg" alt="" width="42" height="42">BriefActions</h2>
@@ -77,7 +88,7 @@ const atomIcon='<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" str
 const dataIcon='<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5"><ellipse cx="50" cy="23" rx="30" ry="12"/><path d="M20 23v52c0 16 60 16 60 0V23M20 40c0 16 60 16 60 0M20 57c0 16 60 16 60 0"/></svg>';
 const graphIcon='<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M27 25l46 25-46 25V25M27 25l12 25-12 25M39 50h34"/><circle cx="27" cy="25" r="8" fill="#101b24"/><circle cx="27" cy="75" r="8" fill="#101b24"/><circle cx="73" cy="50" r="8" fill="#101b24"/><circle cx="39" cy="50" r="5" fill="currentColor"/></svg>';
 const stackItems=[
-{name:'Python',category:'LANGUAGE',subtitle:'PART OF THE TOOLKIT',description:'Python powers BriefActions’ evidence-backed extraction, saved history, and task/calendar operations. Bounded workers keep imported code ready across requests.',context:'BRIEFACTIONS / EXTRACTION & HISTORY',icon:'<span class="icon-small">Py</span>',color:'#e5c989'},
+{name:'Python',category:'LANGUAGE',subtitle:'PART OF THE TOOLKIT',description:'Python powers BriefActions’ transcript extraction and Meridian’s retail data cleaning, segmentation, basket analysis, and forecast evaluation.',context:'BRIEFACTIONS / MERIDIAN',icon:'<span class="icon-small">Py</span>',color:'#e5c989'},
 {name:'JavaScript',category:'LANGUAGE',subtitle:'THE CONNECTIVE TISSUE',description:'From React interfaces to Express APIs, JavaScript connects the frontend and backend of my full-stack projects.',context:'FULL-STACK APPLICATIONS',icon:'JS',color:'#d9c875'},
 {name:'React / Next.js',category:'FRONTEND',subtitle:'INTERFACES THAT CONNECT',description:'TaskBoard’s frontend is built with React 19 and Next.js 15, bringing projects, sprints, tickets, and attachments into one interface.',context:'TASKBOARD / FRONTEND',icon:atomIcon,color:'#80e5ec'},
 {name:'Node.js / Express',category:'BACKEND',subtitle:'BEHIND THE INTERFACE',description:'More than 40 REST API operations for TaskBoard’s project, sprint, team, ticket, attachment, and admin workflows.',context:'TASKBOARD / REST API',icon:'<span class="icon-small">{ API }</span>',color:'#99ce9b'},
@@ -97,6 +108,7 @@ document.querySelector('#copy-email').addEventListener('click',async()=>{const s
 // The featured project selector also turns the orbital sculpture.
 const featuredProjects=[
   {key:'taskboard',name:'TaskBoard',image:'assets/projects/taskboard-board.jpg',alt:'TaskBoard interface with sample projects and tickets',logo:'assets/logos/taskboard-pictogram.svg',accent:'#88d9ed'},
+  {key:'meridian',name:'Meridian',image:'assets/projects/meridian-overview.jpg',alt:'Meridian retail dashboard with historical sales and order metrics',logo:'assets/logos/meridian.svg',accent:'#c5ec88'},
   {key:'flow',name:'BriefActions',image:'assets/projects/briefactions-review.png',alt:'BriefActions review workspace with supporting transcript evidence',logo:'assets/logos/briefactions.svg',accent:'#c3a5ed'}
 ];
 let featuredIndex=0;
@@ -105,7 +117,7 @@ function featureProject(index,action){
   const project=featuredProjects[featuredIndex];
   document.documentElement.dataset.project=project.key;
   document.documentElement.style.setProperty('--accent',project.accent);
-  document.querySelector('#featured-number').textContent=String(featuredIndex+1).padStart(2,'0')+' / 02';
+  document.querySelector('#featured-number').textContent=String(featuredIndex+1).padStart(2,'0')+' / '+String(featuredProjects.length).padStart(2,'0');
   document.querySelector('#featured-name').textContent=project.name;
   document.querySelector('#scene-identity').textContent='PROJECT '+String(featuredIndex+1).padStart(2,'0')+' / '+project.name.toUpperCase();
   document.querySelector('#hero-scene').setAttribute('aria-label','Interactive orbital sculpture featuring '+project.name+' above a planetary horizon');

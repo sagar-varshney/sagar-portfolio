@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-labelledby="title description">
   <title id="title">Sagar Varshney — Full-stack developer / AI builder</title>
-  <desc id="description">Web applications. Useful AI. Selected work: TaskBoard and BriefActions. A dark cinematic portfolio card with an original chrome orbital illustration.</desc>
+  <desc id="description">Web applications. Useful AI. Selected work: TaskBoard, Meridian, and BriefActions. A dark cinematic portfolio card with an original chrome orbital illustration.</desc>
   <defs>
     <radialGradient id="sky" cx="0" cy="0" r="1" gradientTransform="translate(969 250) rotate(134) scale(707 541)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#15313B"/><stop offset=".48" stop-color="#0C171F"/><stop offset="1" stop-color="#080B10"/>
@@ -79,10 +79,13 @@
     <rect x="12" y="27" width="7" height="10" rx="1.5" fill="#87E8EE"/><rect x="29" y="27" width="7" height="16" rx="1.5" fill="#87E8EE"/><rect x="46" y="27" width="7" height="7" rx="1.5" fill="#87E8EE"/>
   </g>
   <text x="129" y="535" fill="#DBE4E0" font-family="Arial,Helvetica,sans-serif" font-size="17">TaskBoard</text>
-  <path d="M269 514v29" stroke="#536975" stroke-opacity=".5"/>
+  <path d="M244 514v29" stroke="#536975" stroke-opacity=".5"/>
+  <g transform="translate(263 507) scale(.65)"><path fill="#B2BAFF" d="M11 53l7-24h9l-7 24zm14 0L35 17h9L34 53zm14 0L48 23h9L48 53z"/></g>
+  <text x="314" y="535" fill="#DBE4E0" font-family="Arial,Helvetica,sans-serif" font-size="17">Meridian</text>
+  <path d="M411 514v29" stroke="#536975" stroke-opacity=".5"/>
   <!-- Existing BriefActions mark, retaining the original product blue. -->
-  <g transform="translate(299 507) scale(.65)"><path fill="#0084C7" d="M6 25 25 6h33L46 18H30L18 30v16H6V25Zm52 14L39 58H6l12-12h16l12-12V18h12v21Z"/></g>
-  <text x="350" y="535" fill="#DBE4E0" font-family="Arial,Helvetica,sans-serif" font-size="17">BriefActions</text>
+  <g transform="translate(430 507) scale(.65)"><path fill="#0084C7" d="M6 25 25 6h33L46 18H30L18 30v16H6V25Zm52 14L39 58H6l12-12h16l12-12V18h12v21Z"/></g>
+  <text x="481" y="535" fill="#DBE4E0" font-family="Arial,Helvetica,sans-serif" font-size="17">BriefActions</text>
   <path d="M80 575h1040" stroke="#6E8C9B" stroke-opacity=".16"/>
   <text x="81" y="600" fill="#78909D" font-family="Arial,Helvetica,sans-serif" font-size="9" letter-spacing="1.6">INTERFACES · DATA · INTELLIGENCE</text>
   <text x="1120" y="600" fill="#78909D" font-family="Arial,Helvetica,sans-serif" font-size="9" letter-spacing="1.6" text-anchor="end">SAGAR VARSHNEY</text>

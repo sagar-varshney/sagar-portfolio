@@ -43,6 +43,45 @@
         }
       ]
     },
+    meridian: {
+      name: 'Meridian',
+      provenance: 'Meridian interface · historical UCI datasets (CC BY 4.0).',
+      steps: [
+        {
+          label: 'Explore sales',
+          title: 'See sales, orders, and customers in one view',
+          description: 'Filter historical retail activity by country and period, and compare the results with the preceding period.',
+          image: 'assets/projects/meridian-overview.jpg',
+          alt: 'Meridian retail overview with country and period filters, sales, order, and customer cards.',
+          width: 1280,
+          height: 720,
+          frame: 'overview',
+          position: 'center top'
+        },
+        {
+          label: 'Inspect the data',
+          title: 'See what went into the analysis',
+          description: 'Data Studio shows the source row count, the number of retained purchase lines, and how duplicates and credits are handled.',
+          image: 'assets/projects/meridian-data-studio.jpg',
+          alt: 'Meridian Data Studio showing 1,067,371 historical UCI records, retained purchase lines, and CSV import controls.',
+          width: 1280,
+          height: 720,
+          frame: 'data',
+          position: 'center top'
+        },
+        {
+          label: 'Evaluate forecasts',
+          title: 'Compare forecasts against a simple baseline',
+          description: 'On a separate UCI dataset, a four-week moving average had 14.9% lower forecast error than using the previous week’s sales. The result is from a historical backtest.',
+          image: 'assets/projects/meridian-benchmark.jpg',
+          alt: 'Meridian forecast benchmark comparing earlier selection and later evaluation errors for weekly sales forecasts.',
+          width: 1280,
+          height: 720,
+          frame: 'benchmark',
+          position: 'center center'
+        }
+      ]
+    },
     briefactions: {
       name: 'BriefActions',
       provenance: 'BriefActions interface · invented example meeting.',
@@ -171,7 +210,6 @@
     imageLink.target = '_blank';
     imageLink.rel = 'noopener';
     const image = element('img', 'walkthrough-image');
-    image.loading = 'lazy';
     image.decoding = 'async';
     imageLink.append(image);
     const caption = element('figcaption', 'walkthrough-caption', tour.provenance);

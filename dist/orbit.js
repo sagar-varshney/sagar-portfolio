@@ -233,6 +233,7 @@ if (container && canvas) {
     };
     const sceneProjects = {
       taskboard: {label: 'TASKBOARD', accent: '#87e8ee'},
+      meridian: {label: 'MERIDIAN', accent: '#c5ec88'},
       flow: {label: 'BRIEFACTIONS', accent: '#b5a0ff'},
     };
     // Exact BriefActions product mark from web/public/flow.svg (original blue).
@@ -240,6 +241,7 @@ if (container && canvas) {
     // TaskBoard's app uses text "TB"; this board symbol is a new portfolio pictogram.
     const taskboardOutline = new Path2D('M14 10h36a7 7 0 0 1 7 7v30a7 7 0 0 1-7 7H14a7 7 0 0 1-7-7V17a7 7 0 0 1 7-7Z');
     const taskboardDividers = new Path2D('M8 21h48M24 22v30M41 22v30');
+    const meridianMark = new Path2D('M11 53l7-24h9l-7 24zm14 0L35 17h9L34 53zm14 0L48 23h9L48 53z');
     function selectProject(project) {
       const selected = sceneProjects[project];
       if (!selected) return;
@@ -252,6 +254,9 @@ if (container && canvas) {
         insigniaContext.shadowColor = 'rgba(0,132,199,.30)';
         insigniaContext.shadowBlur = 9;
         insigniaContext.fill(briefActionsMark);
+      } else if (project === 'meridian') {
+        insigniaContext.fillStyle = '#b2baff';
+        insigniaContext.fill(meridianMark);
       } else {
         insigniaContext.strokeStyle = '#F4F6EE';
         insigniaContext.lineWidth = 3;
